@@ -7,12 +7,68 @@
     "precio": 2500,
     "imagen": "img/espresso.jpg"
   },
-  {
+{
     "id": 2,
+    "nombre": "Latte",
+    "categoria": "Coffee To Go",
+    "descripcion": "Café espresso intenso con leche",
+    "precio": 2500,
+    "imagen": "img/espresso.jpg"
+  },
+{
+    "id": 3,
+    "nombre": "Lágrima",
+    "categoria": "Coffee To Go",
+    "descripcion": "Leche manchada con café espresso intenso",
+    "precio": 2500,
+    "imagen": "img/espresso.jpg"
+  },
+  {
+    "id": 4,
     "nombre": "Brasil Santos",
     "categoria": "Café Molido",
     "descripcion": "250 g",
     "precio": 6500,
-    "imagen": "img/brasil.jpg"
+    "imagen": "img/ground.jpg"
+  },
+  {
+    "id": 5,
+    "nombre": "Etiopía",
+    "categoria": "Café Molido",
+    "descripcion": "250 g",
+    "precio": 6500,
+    "imagen": "img/ground.jpg"
+  },
+  {
+    "id": 6,
+    "nombre": "Colombia",
+    "categoria": "Café Molido",
+    "descripcion": "250 g",
+    "precio": 6500,
+    "imagen": "img/ground.jpg"
+  },
+  {
+    "id": 7,
+    "nombre": "Brasil light blend",
+    "categoria": "Café Molido",
+    "descripcion": "250 g",
+    "precio": 6500,
+    "imagen": "img/ground.jpg"
+  },
+  {
+    "id": 8,
+    "nombre": "Selección Argenta",
+    "categoria": "Café Molido",
+    "descripcion": "250 g",
+    "precio": 6500,
+    "imagen": "img/ground.jpg"
+  },
+  {
+    "id": 9,
+    "nombre": "Mix de la casa",
+    "categoria": "Café Molido",
+    "descripcion": "250 g",
+    "precio": 6500,
+    "imagen": "img/ground.jpg"
   }
 ]

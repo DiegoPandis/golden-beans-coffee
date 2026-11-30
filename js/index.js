@@ -67,14 +67,18 @@ function mostrarProductos() {
 
 // Mensaje mientras esperamos la respuesta de la API
 function mostrarCargando() {
-  const grilla = document.getElementById("grilla-productos");
-  grilla.innerHTML = `<p class="mensaje-grilla"><i class="fa-solid fa-spinner fa-spin"></i> Cargando productos...</p>`;
+  const grillatogo = document.getElementById("grilla-togo");
+  grillatogo.innerHTML = `<p class="mensaje-grilla"><i class="fa-solid fa-spinner fa-spin"></i> Cargando productos...</p>`;
+  const grillamolido = document.getElementById("grilla-molido");
+  grillamolido.innerHTML = `<p class="mensaje-grilla"><i class="fa-solid fa-spinner fa-spin"></i> Cargando productos...</p>`;
 }
 
 // Mensaje si la API no responde
 function mostrarError() {
-  const grilla = document.getElementById("grilla-productos");
-  grilla.innerHTML = `<p class="mensaje-grilla">No se pudo cargar los productos. Reintente más tarde.</p>`;
+  const grillatogo = document.getElementById("grilla-togo");
+  grillatogo.innerHTML = `<p class="mensaje-grilla">No se pudo cargar los productos. Reintente más tarde.</p>`;
+  const grillamolido = document.getElementById("grilla-molido");
+  grillamolido.innerHTML = `<p class="mensaje-grilla">No se pudo cargar los productos. Reintente más tarde.</p>`;
 }
 
 

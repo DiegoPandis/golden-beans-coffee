@@ -1,6 +1,14 @@
 
-/*nuevo comentario*/
-/* Estilos para DIP Fitness - TTFEJS-H22026 */
+/*Manejo de colores por variable*/
+:root {
+    --color-primary: #6f4e37;
+    --color-secondary: #c89f65;
+    --color-background: #f8f5f2;
+    --color-accent: #5a3f2d;
+    --color-text: #333;
+    --color-white: #fff;
+}
+
 
 /* ============================================================
      1) RESET BASICO
@@ -30,16 +38,15 @@
      2) HEADER - DP: el menu pasa a ser lista vertical
      ============================================================ */
 /* Agrego la fuente que quiero en el header */
-
 .syncopate-bold {
   font-family: "Syncopate", sans-serif;
   font-weight: 700;
   font-style: normal;
-  font-size: 54px;   
+  font-size: 54px;
 }
 
   header {
-    background: #e93639;
+    background: var(--color-primary);
     color: white;
     padding: 20px 10px;
   }
@@ -112,8 +119,8 @@
   .boton, .boton2 {
     display: inline-block;
     margin-top: 20px;
-    background: #ec5e5e;
-    color: #222;
+    background: var(--color-secondary);
+    color: var(--color-text);
     padding: 12px 28px;
     border-radius: 12px;
     text-decoration: none;
@@ -250,13 +257,13 @@
     justify-content: center;
   }
 
-#programas {
+#togo {
   background-color:black; 
   padding: 20px;
   border-radius: 10px;
 }
 
-#programas .titulo-seccion {
+#togo .titulo-seccion {
   color: white;
   margin-top: 0;
 }
@@ -296,7 +303,7 @@
   .categoria {
     font-size: 12px;
     text-transform: uppercase;
-    color: #ec5e5e;
+    color: var(--color-accent);
     letter-spacing: 1px;
   }
 
@@ -307,12 +314,12 @@
   .precio {
     font-size: 20px;
     font-weight: bold;
-    color: #ec5e5e;
+    color: var(--color-accent);
     margin-top: auto;         /* empuja el precio al fondo de la card */
   }
 
   .card button {
-    background: #ec5e5e;
+    background: var(--color-accent);
     color: white;
     border: none;
     padding: 10px;
@@ -322,7 +329,7 @@
   }
 
   .card button:hover {
-    background: #ec5e5e;
+    background: var(--color-secondary);
   }
 
   /* ============================================================
@@ -361,7 +368,7 @@
   }
 
   .columna a:hover {
-    color: #ec5e5e;
+    color: var(--color-secondary);
   }
 
   /* Los iconos de redes, en fila y separados */
@@ -385,7 +392,7 @@
   }
 
   .redes a:hover {
-    background: #ec5e5e;
+    background: var(--color-accent);
     color: white;
   }
 
@@ -442,7 +449,7 @@
 
   .datos-contacto h3 {
     font-size: 18px;
-    color: #ec5e5e;
+    color: var(--color-accent);
     margin-bottom: 10px;
   }
 
@@ -457,7 +464,7 @@
 
   /* Los iconos quedan todos alineados a la misma distancia */
   .datos-contacto li i {
-    color: #ec5e5e;
+    color: var(--color-accent);
     width: 22px;
   }
 
@@ -467,7 +474,7 @@
   }
 
   .datos-contacto a:hover {
-    color: #ec5e5e;
+    color: var(--color-accent);
     text-decoration: underline;
   }
 
@@ -509,7 +516,7 @@
 }
 
 .columna button {
-  background: #ec5e5e;
+  background: var(--color-accent);
   color: #fff;
   border: none;
   padding: 10px;
@@ -518,5 +525,5 @@
 }
 
 .columna button:hover {
-  background: #d94c4c;
+  background: var(--color-secondary);
 }

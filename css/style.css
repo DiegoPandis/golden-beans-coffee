@@ -1,0 +1,522 @@
+
+/*nuevo comentario*/
+/* Estilos para DIP Fitness - TTFEJS-H22026 */
+
+/* ============================================================
+     1) RESET BASICO
+     Sacamos los margenes que el navegador pone por defecto.
+     ============================================================ */
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;   /* el padding NO agranda la caja */
+  }
+
+  body {
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.5;
+    color: #222;
+    background: #FAFAFA;
+  }
+
+  /* Clase reutilizable: centra el contenido y le pone un ancho maximo */
+  .contenedor {
+    max-width: 1100px;
+    margin: 0 auto;          /* 0 arriba/abajo, auto a los costados = centrado */
+    padding: 0 20px;
+  }
+
+  /* ============================================================
+     2) HEADER - DP: el menu pasa a ser lista vertical
+     ============================================================ */
+/* Agrego la fuente que quiero en el header */
+
+.syncopate-bold {
+  font-family: "Syncopate", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+  font-size: 54px;   
+}
+
+  header {
+    background: #e93639;
+    color: white;
+    padding: 20px 10px;
+  }
+  
+
+  .barra-nav {
+    display: flex;
+    justify-content: space-between;  /* separa logo y menu a los extremos */
+    align-items: left;             /* los alinea a la misma altura */
+    flex-wrap: wrap;                 /* en pantallas chicas bajan de linea */
+    gap: 5px;
+  }
+
+  /* El menu tambien es flex: los <li> quedan en fila */
+  .menu {
+    display: box;
+    gap: 5px;
+    list-style: none;        /* saca los puntitos de la lista */
+  }
+
+  .menu a {
+    color: white;
+    text-decoration: none;
+  }
+
+  .menu a:hover {
+    text-decoration: underline;
+    /* DP: al hacer hover que haga subrayado */
+  }
+
+  /* ============================================================
+     3) HERO (banner de bienvenida)
+     Al destque HERO le agrego un video de Youtube a la derecha, que se oculta en resoluciones menores a 768px
+     ============================================================ */
+  .hero {
+    background: #dcd9d9;
+    color: rgb(0);
+    padding: 50px 20px;
+  }
+
+    /* Contenedor Flex para ordenar las 2 columnas */
+  .hero-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center; 
+    justify-content: space-between;
+    gap: 40px;
+  }
+
+
+/* Columna Izquierda (Texto) */
+.hero-texto {
+  flex: 1;
+  text-align: left; /* Justificado/alineado a la izquierda */
+}
+
+  .hero h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+  }
+
+  /* Contenedor para alinear los dos botones juntos horizontalmente */
+  .hero-botones {
+    margin-top: 20px;
+    display: flex;
+    gap: 12px;
+  }
+
+  .boton, .boton2 {
+    display: inline-block;
+    margin-top: 20px;
+    background: #ec5e5e;
+    color: #222;
+    padding: 12px 28px;
+    border-radius: 12px;
+    text-decoration: none;
+    font-weight: bold;
+  }
+
+  .boton:hover, .boton2:hover {
+    font-style: italic; /* italic */
+  }
+
+  /* Definiciones para Hero Video */
+/* Columna Derecha (Video) */
+.hero-video {
+  flex: 1;
+  width: 100%;
+}
+
+/* Formato responsivo en proporción 16:9 para YouTube */
+.video-responsive {
+  position: relative;
+  padding-bottom: 56.25%; /* Mantener aspecto de video 16:9 */
+  height: 0;
+  overflow: hidden;
+  border-radius: 12px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15); /* Sombra elegante */
+}
+
+.video-responsive iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+/* Se oculta para pantallas pequeñas */
+@media (max-width: 768px) {
+  .hero-container {
+    flex-direction: column;
+    text-align: center;
+  }
+  .hero-texto {
+    text-align: center;
+  }
+
+  .hero-botones {
+    justify-content: center;
+  }
+  .hero-video {
+    display: none; 
+  }
+
+}
+   /* ============================================================
+     3-B) About us (seccion nosotros)
+     ============================================================ */
+  .AboutUs {
+    background: whitesmoke;
+    color: black;
+    padding: 40px 20px;
+    border: 2px solid black;
+    max-width: 1200px;
+    margin: 30px auto;
+    border-radius: 12px;
+  }
+
+.contenedor-aboutus {
+  display: flex;
+  align-items: center;   /* centra verticalmente */
+  gap: 30px;             /* espacio entre imagen y texto */
+}
+
+.imagen-aboutus img {
+  max-width: 300px;      /* ajusta el tamaño de la imagen */
+  width: 100%;
+  height: auto;
+  border-radius: 8px;   
+  object-fit: cover;     /* recorta la imagen si es necesario */
+}
+
+.texto-aboutus {
+  flex: 1;               /* ocupa el resto del espacio */
+  padding: 10px;
+  text-align: center; /* Centra el texto */
+}
+
+.texto-aboutus .titulo-seccion {
+  font-size: 32px;
+  margin-top: 0;
+  margin-bottom: 15px;
+  font-weight: bold;
+}
+
+.texto-aboutus p {
+  font-size: 17px;
+  line-height: 1.6;               /* Mejor legibilidad entre líneas */
+  margin-bottom: 12px;
+}
+
+/* Responsivo para celulares */
+/* Ubica la imagen arriba del texto */
+@media (max-width: 768px) {
+  .contenedor-aboutus {
+    flex-direction: column;       
+    text-align: center;
+  }
+
+  .imagen-aboutus img {
+    max-width: 250px;
+  }
+}
+
+
+  /* ============================================================
+     4) MAIN + GRILLA DE PRODUCTOS
+     Este es el flexbox mas importante del ejercicio:
+     flex-wrap: wrap  => las cards bajan de linea solas.
+     ============================================================ */
+  main {
+    padding-bottom: 50px;
+  }
+
+  .titulo-seccion {
+    text-align: center;
+    margin: 50px 0 30px;
+    font-size: 28px;
+  }
+
+  .grilla-productos {
+    display: flex;
+    flex-wrap: wrap;          /* si no entran, pasan a la fila de abajo */
+    gap: 25px;                /* separacion entre cards */
+    justify-content: center;
+  }
+
+#programas {
+  background-color:black; 
+  padding: 20px;
+  border-radius: 10px;
+}
+
+#programas .titulo-seccion {
+  color: white;
+  margin-top: 0;
+}
+
+  /* flex: crecer | achicarse | ancho base
+     Con 320px de base entran 3 por fila en pantalla grande,
+     2 en tablet y 1 en celular. */
+  .card {
+    flex: 0 1 320px;
+    background: white;
+    border: 1px solid #E0E0E0;
+    border-radius: 8px;
+    overflow: hidden;         /* recorta la imagen a las esquinas redondeadas */
+    display: flex;
+    flex-direction: column;   /* imagen arriba, texto abajo (en columna) */
+  }
+
+  .card:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  }
+
+  .card img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;        /* la imagen se recorta sin deformarse */
+    display: block;
+  }
+
+  .card-info {
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    flex: 1;                  /* ocupa el espacio sobrante: cards parejas */
+  }
+
+  .categoria {
+    font-size: 12px;
+    text-transform: uppercase;
+    color: #ec5e5e;
+    letter-spacing: 1px;
+  }
+
+  .card h3 {
+    font-size: 18px;
+  }
+
+  .precio {
+    font-size: 20px;
+    font-weight: bold;
+    color: #ec5e5e;
+    margin-top: auto;         /* empuja el precio al fondo de la card */
+  }
+
+  .card button {
+    background: #ec5e5e;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+  }
+
+  .card button:hover {
+    background: #ec5e5e;
+  }
+
+  /* ============================================================
+     5) FOOTER
+     Otra vez flex: tres columnas que se acomodan solas.
+     ============================================================ */
+  footer {
+    background: #222;
+    color: #DDD;
+    padding: 40px 0 20px;
+  }
+
+  .footer-columnas {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 30px;
+  }
+
+  .columna {
+    flex: 1 1 250px;          /* crece, se achica, base 250px */
+  }
+
+  .columna h4 {
+    color: white;
+    margin-bottom: 12px;
+  }
+
+  .columna ul {
+    list-style: none;
+  }
+
+  .columna a {
+    color: #DDD;
+    text-decoration: none;
+  }
+
+  .columna a:hover {
+    color: #ec5e5e;
+  }
+
+  /* Los iconos de redes, en fila y separados */
+  .redes {
+    display: flex;
+    gap: 25px;
+    margin-top: 20px;
+  }
+
+  /* Cada icono va dentro de un circulo.
+     Usamos flex para centrarlo adentro. */
+  .redes a {
+    width: 50px;
+    height: 50px;
+    border-radius: 20%;
+    background: #302f2f;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 18px;
+  }
+
+  .redes a:hover {
+    background: #ec5e5e;
+    color: white;
+  }
+
+  .copyright {
+    text-align: center;
+    border-top: 1px groove #444;
+    margin-top: 30px;
+    padding-top: 15px;
+    font-size: 14px;
+  }
+   .textocentrado {
+    text-align: center;
+    color: #696767;
+    border-top: 0;
+    margin-top: 5px;
+    padding-top: 10px;
+    font-size: 14px;
+  }
+/* Agregado para que copyright y nota queden centrados */
+
+
+  .footer-copy {
+  text-align: center;
+  margin-top: 20px;
+  padding-top: 10px;
+}
+
+.footer-copy p {
+  margin: 5px 0;
+  color: #DDD;
+  font-size: 14px;
+}
+
+  /* ============================================================
+     6) SECCION DE CONTACTO
+     Otro flex: datos a un lado y el mapa al otro.
+     Con flex-wrap, en celular el mapa baja abajo de los datos.
+     DP: Se agrega Formspree para contacto
+     ============================================================ */
+  .bloque-contacto {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    align-items: stretch;
+  }
+
+  .datos-contacto {
+    flex: 1 1 300px;          /* crece, se achica, base 320px */
+    background: white;
+    border: 1px solid #E0E0E0;
+    border-radius: 8px;
+    padding: 25px;
+  }
+
+  .datos-contacto h3 {
+    font-size: 18px;
+    color: #ec5e5e;
+    margin-bottom: 10px;
+  }
+
+  .datos-contacto ul {
+    list-style: none;
+    margin-bottom: 25px;
+  }
+
+  .datos-contacto li {
+    padding: 6px 0;
+  }
+
+  /* Los iconos quedan todos alineados a la misma distancia */
+  .datos-contacto li i {
+    color: #ec5e5e;
+    width: 22px;
+  }
+
+  .datos-contacto a {
+    color: #222;
+    text-decoration: none;
+  }
+
+  .datos-contacto a:hover {
+    color: #ec5e5e;
+    text-decoration: underline;
+  }
+
+  .nota {
+    font-size: 13px;
+    color: #777;
+  }
+
+  /* El mapa: el iframe ocupa todo el ancho de su columna */
+  .mapa {
+    flex: 1 1 340px;
+    min-height: 340px;
+    border-radius: 8px;
+    overflow: hidden;         /* recorta el mapa a las esquinas redondeadas */
+    border: 1px solid #E0E0E0;
+  }
+
+  .mapa iframe {
+    width: 100%;
+    height: 100%;
+    min-height: 340px;
+    border: 0;                /* saca el borde gris que trae el iframe */
+    display: block;
+  }
+
+  /* Agregado campos para FormSpree */
+.columna form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.columna input,
+.columna textarea {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.columna button {
+  background: #ec5e5e;
+  color: #fff;
+  border: none;
+  padding: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.columna button:hover {
+  background: #d94c4c;
+}

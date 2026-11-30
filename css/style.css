@@ -45,6 +45,14 @@
   font-size: 54px;
 }
 
+.syncopate-bold-checkout {
+  font-family: "Syncopate", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+  font-size: 24px;
+}
+
+
   header {
     background: var(--color-primary);
     color: white;

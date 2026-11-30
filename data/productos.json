@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "nombre": "Espresso",
+    "categoria": "Coffee To Go",
+    "descripcion": "Café espresso intenso",
+    "precio": 2500,
+    "imagen": "img/espresso.jpg"
+  },
+  {
+    "id": 2,
+    "nombre": "Brasil Santos",
+    "categoria": "Café Molido",
+    "descripcion": "250 g",
+    "precio": 6500,
+    "imagen": "img/brasil.jpg"
+  }
+]

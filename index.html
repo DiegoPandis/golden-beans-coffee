@@ -31,7 +31,11 @@
         <li><a href="#togo"><i class="fa-solid fa-mug-saucer"></i> Coffee To Go - Listo para llevar</a></li>
         <li><a href="#molido"><i class="fa-solid fa-spoon"></i> Café molido</a></li>
         <li><a href="#contacto"><i class="fa-regular fa-comment-dots"></i> Contactanos</a></li>
-        <li><a href="#"><i class="fa-solid fa-bag-shopping"></i> Carrito</a></li>
+        <li><a href="checkout.html">
+          <i class="fa-solid fa-bag-shopping"></i> Finalizar Compra
+            <span id="contador-carrito" class="contador">0</span>
+          </a>
+        </li>
       </ul>
     </nav>
     
@@ -53,7 +57,7 @@
       <p>El más rico café.</p>
       <div class="hero-botones">
         <a href="#togo" class="boton">Coffee To Go</a>
-        <a href="#molido" class="boton2">Selección Molido</a>
+        <a href="#molido" class="boton2">Café Molido</a>
       </div>
     </div>
 
@@ -86,128 +90,16 @@
   </div>
 </section>
   
-  <!-- Seccion con 3 cards para los programas -->
-  <!-- Se reutiliza clase ya diseñada pero se le agrega color de fondo -->
-  <section id="togo" class="contenedor">
+  <!-- Sección de productos: Coffee To Go y Café Molido -->
+<section id="togo" class="contenedor">
     <h2 class="titulo-seccion">Coffee To Go</h2>
-    <div class="grilla-productos">
-<!-- PROGRAMAS -->
-      <!-- Card 1 -->
-      <article class="card">
-        <img src="https://placehold.co/500x250/green/black?font=montserrat&text=Indoor\nBike" alt="Indoor Bike">
-        <div class="card-info">
-          <h3>Indoor Bike</h3>
-          <p>Prepará las mejores clases divertidas y dinámicas.</p>
-          <span class="precio">Comienza el 18/10/2026</span>
-          <button><i class="fa-solid fa-graduation-cap"></i> Agregar al carrito Cursos</button>
-        </div>
-      </article>
+    <div id="grilla-togo" class="grilla-productos"></div>
+</section>
 
-      <!-- Card 2 -->
-      <article class="card">
-        <img src="https://placehold.co/500x250/red/black?font=montserrat&text=Indoor\nBox" alt="Fitness de combate">
-        <div class="card-info">
-          <h3>Fitness de combate</h3>
-          <p>Entrena con fuerza y estilo en nuestras clases de boxeo.</p>
-          <span class="precio">Comienza el 25/10/2026</span>
-          <button><i class="fa-solid fa-graduation-cap"></i> Agregar al carrito Cursos</button>
-        </div>
-      </article>
-
-      <!-- Card 3 -->
-      <article class="card">
-        <img src="https://placehold.co/500x250/765FB9/white?font=montserrat&text=Ritmos" alt="Ritmos">
-        <div class="card-info">
-          <h3>Ritmos</h3>
-          <p>Clases de danza y ejercicio que combinan música y movimiento.</p>
-          <span class="precio">Comienza el 10/11/2026</span>
-          <button><i class="fa-solid fa-graduation-cap"></i> Agregar al carrito Cursos</button>
-        </div>
-      </article>
-
-    </div>
-  </section>
-
- <!-- Seccion con las 6 cards de productos -->
-  <section id="molido" class="contenedor">
+<section id="molido" class="contenedor">
     <h2 class="titulo-seccion">Café Molido</h2>
-
-    <div class="grilla-productos">
-
-      <!-- Card 1 -->
-      <article class="card">
-        <img src="https://placehold.co/400x300/2E82DC/white?font=montserrat&text=Musculosa\nTank Top" alt="Musculosa para entrenamiento">
-        <div class="card-info">
-          <span class="categoria">Indumentaria</span>
-          <h3>Musculosa para Entrenamiento</h3>
-          <p>Tela Dry Fit Transpirable.</p>
-          <span class="precio">$20.000</span>
-          <button><i class="fa-solid fa-bag-shopping"></i> Agregar al carrito Accesorios</button>
-        </div>
-      </article>
-
-      <!-- Card 2 -->
-      <article class="card">
-        <img src="https://placehold.co/400x300/479613/FFFFFF?font=montserrat&text=Calza con\nbadana" alt="Calza con badana">
-        <div class="card-info">
-          <span class="categoria">Indumentaria</span>
-          <h3>Calza con Badana y bolsillo lateral</h3>
-          <p>Especial para clases de Bike y uso en ciclismo.</p>
-          <span class="precio">$50.000</span>
-          <button><i class="fa-solid fa-bag-shopping"></i> Agregar al carrito Accesorios</button>
-        </div>
-      </article>
-
-      <!-- Card 3 -->
-      <article class="card">
-        <img src="https://placehold.co/400x300/BBA11B/black?font=montserrat&text=Bermuda" alt="Bermuda">
-        <div class="card-info">
-          <span class="categoria">Indumentaria</span>
-          <h3>Bermuda en tela Dry Fit</h3>
-          <p>Comodidad y estilo  para tus clases.</p>
-          <span class="precio">$25.000</span>
-          <button><i class="fa-solid fa-bag-shopping"></i> Agregar al carrito Accesorios</button>
-        </div>
-      </article>
-
-      <!-- Card 4 -->
-      <article class="card">
-        <img src="https://placehold.co/400x300/3B684B/white?font=montserrat&text=Cantimplora" alt="Cantimplora">
-        <div class="card-info">
-          <span class="categoria">Accesorios</span>
-          <h3>Cantimplora</h3>
-          <p>Material: Acero Inoxidable.</p><p>Capacidad 750 ml.</p>
-          <span class="precio">$15.000</span>
-          <button><i class="fa-solid fa-bag-shopping"></i> Agregar al carrito Accesorios</button>
-        </div>
-      </article>
-
-      <!-- Card 5 -->
-      <article class="card">
-        <img src="https://placehold.co/400x300/0705B3/white?font=montserrat&text=Guantes\nde box" alt="Guantes de box">
-        <div class="card-info">
-          <span class="categoria">Accesorios</span>
-          <h3>Guantes de box 12 OZ.</h3>
-          <p>Variedad de colores. Material Cuero PU.</p>
-          <span class="precio">$80.000</span>
-          <button><i class="fa-solid fa-bag-shopping"></i> Agregar al carrito Accesorios</button>
-        </div>
-      </article>
-
-      <!-- Card 6 -->
-      <article class="card">
-        <img src="https://placehold.co/400x300/BBBBBE/0705B3?font=montserrat&text=Toalla\nde mano" alt="Toalla de mano">
-        <div class="card-info">
-          <span class="categoria">Accesorios</span>
-          <h3>Toalla de mano</h3>
-          <p>Material: Algodón. Tamaño: 30x60 cm.</p>
-          <span class="precio">$8.500</span>
-          <button><i class="fa-solid fa-bag-shopping"></i> Agregar al carrito Accesorios</button>
-        </div>
-      </article>
-
-    </div>
-  </section>
+    <div id="grilla-molido" class="grilla-productos"></div>
+</section>
 
 
 
@@ -229,8 +121,6 @@
         <ul>
           <li><i class="fa-solid fa-square-phone"></i> Teléfono: <a href="tel:+541145551600">+54 11 4555-1600</a></li>
           <li><i class="fa-solid fa-link"></i> URL: <a href="https://www.goldenbeanscoffee.com.ar" target="_blank">goldenbeanscoffee.com.ar</a></li>
-          <!-- <li><i class="fa-solid fa-square-envelope"></i> <a href="mailto:mail@mailer.com">mail@mailer.com</a></li> -->
-          <!-- El mail se omite ya que se ubica formspree para contacto -->
         </ul>
         <p class="nota"></p>
       </div>
@@ -295,6 +185,14 @@
   </div>
 
 </footer>
+
+<!--Referencia a SweetAlert2 -->
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11.12.4/dist/sweetalert2.all.min.js"></script>
+
+<!-- Cargo productos y luego funciones de carrito -->
+<script src="js/productos.js"></script>
+<script src="js/carrito.js"></script>
+<script src="js/index.js"></script>
 
 </body>
 </html>

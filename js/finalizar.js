@@ -47,18 +47,18 @@ function finalizarCompra() {
 
   if (obtenerCarrito().length === 0) {
     Swal.fire({
-      icon: "warning",
-      title: "Carrito vacío",
-      text: "No hay productos en el carrito."
+      icon: "error",
+      title: "No podemos procesar el pedido",
+      text: "No hay productos en tu pedido."
     });
     return;
   }
 
   if (nombre === "" || email === "") {
     Swal.fire({
-      icon: "error",
-      title: "Faltan datos",
-      text: "Completá tu nombre y tu email."
+      icon: "question",
+      title: "No podemos procesar el pedido",
+      text: "Completá tu nombre y tu email para realizar el pedido."
     });
     return;
   }
@@ -68,11 +68,12 @@ function finalizarCompra() {
   vaciarCarrito();
 
   Swal.fire({
-    icon: "success",
+    icon: "info",
     title: "¡Gracias por tu compra, " + nombre + "!",
     text: "Total pagado: " + formatearPrecio(total),
     confirmButtonText: "Volver a la tienda",
-    confirmButtonColor: "#2F8F83"
+    confirmButtonColor: "#c89f65",
+    draggable: true
   }).then(function () {
     // .then se ejecuta cuando el usuario cierra el cartel
     window.location.href = "index.html";

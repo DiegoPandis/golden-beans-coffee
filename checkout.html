@@ -40,7 +40,45 @@
 </header>
 
 <!-- ==================== MAIN ==================== -->
-<main>
+<main class="contenedor">
+  <h2 class="titulo-seccion">Finalizar Pedido</h2>
+
+  <div class="bloque-checkout">
+
+    <!-- Columna 1: lo que hay en el carrito (lo llena js/finalizar.js) -->
+    <section class="resumen-carrito">
+      <h3>  
+        <i class="fa-solid fa-mug-hot"></i>Tu pedido
+      </h3>
+      
+      <div id="lista-carrito"></div>
+
+      <p class="total">Total: <span id="total-carrito">$0</span></p>
+      <button class="boton-secundario" onclick="vaciarCarrito(); mostrarCarrito();">
+        <i class="fa-solid fa-trash"></i> Vaciar Pedido
+      </button>
+    </section>
+
+    <!-- Columna 2: datos del comprador -->
+    <section class="formulario-compra">
+    
+      <h3>
+        <i class="fa-solid fa-user"></i>Datos para el Retiro
+      </h3>
+
+      <label for="nombre">Nombre</label>
+      <input type="text" id="nombre" placeholder="Ej: Juan Pérez">
+
+      <label for="email">Email</label>
+      <input type="email" id="email" placeholder="juan@tumail.com">
+
+      <button class="boton" onclick="finalizarCompra()">
+        <i class="fa-solid fa-check"></i> Confirmar Pedido
+      </button>
+    </section>
+
+  </div>
+</main>
 
   
 

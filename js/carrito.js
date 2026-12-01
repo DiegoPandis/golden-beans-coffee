@@ -50,11 +50,11 @@ function agregarProducto(id) {
   // Cartelito chico (toast) arriba a la derecha que se va solo
   Swal.fire({
     toast: true,
-    position: "top-end",
+    position: "center",
     icon: "success",
     title: "Agregaste: " + producto.nombre,
     showConfirmButton: false,
-    timer: 1500
+    timer: 1000
   });
 }
 

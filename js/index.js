@@ -1,31 +1,7 @@
 /* ============================================================
    PAGINA DE PRODUCTOS
-   Pide los productos a la API y arma una card por cada uno.
+   Armado dinamico
    ============================================================ */
-
-/* function mostrarProductos() {
-  const grilla = document.getElementById("grilla-productos");
-  grilla.innerHTML = "";   // empezamos con la grilla vacia
-
-  for (let i = 0; i < productos.length; i++) {
-    const producto = productos[i];
-
-    grilla.innerHTML += `
-      <article class="card">
-        <img src="${producto.imagen}" alt="${producto.nombre}">
-        <div class="card-info">
-          <span class="categoria">${producto.categoria}</span>
-          <h3>${producto.nombre}</h3>
-          <p>${producto.descripcion}</p>
-          <span class="precio">${formatearPrecio(producto.precio)}</span>
-          <button onclick="agregarProducto(${producto.id})">
-            <i class="fa-solid fa-cart-plus"></i> Agregar al carrito
-          </button>
-        </div>
-      </article>
-    `;
-  }
-} */
 
 function crearCard(producto) {
   return `
@@ -65,7 +41,7 @@ function mostrarProductos() {
 
 
 
-// Mensaje mientras esperamos la respuesta de la API
+// Mensaje mientras cargan los productos, para que no quede la grilla vacia
 function mostrarCargando() {
   const grillatogo = document.getElementById("grilla-togo");
   grillatogo.innerHTML = `<p class="mensaje-grilla"><i class="fa-solid fa-spinner fa-spin"></i> Cargando productos...</p>`;
@@ -73,7 +49,7 @@ function mostrarCargando() {
   grillamolido.innerHTML = `<p class="mensaje-grilla"><i class="fa-solid fa-spinner fa-spin"></i> Cargando productos...</p>`;
 }
 
-// Mensaje si la API no responde
+// Mensaje hay error en carga de productos, para que no quede la grilla vacia
 function mostrarError() {
   const grillatogo = document.getElementById("grilla-togo");
   grillatogo.innerHTML = `<p class="mensaje-grilla">No se pudo cargar los productos. Reintente más tarde.</p>`;

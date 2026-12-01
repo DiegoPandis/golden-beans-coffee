@@ -1,7 +1,34 @@
 /* ============================================================
    PAGINA DE PRODUCTOS
    Armado dinamico
+   Agrego el consumo de la API de curiosidades del café, para mostrar un mensaje al usuario.
    ============================================================ */
+
+async function mostrarDatoCafe() {
+  try {
+    const response = await fetch("https://api.adviceslip.com/advice");
+    if (!response.ok) {
+      throw new Error(`Error ${response.status}`);
+    }
+    const data = await response.json();
+    Swal.fire({
+      icon: "info",
+      title: "Frase del día ☕ (en inglés)",
+      text: data.slip.advice,
+      confirmButtonText: "Cerrar",
+      confirmButtonColor: "#c89f65"
+    });
+  } catch (error) {
+    console.error(error);
+    Swal.fire({
+      icon: "error",
+      title: "No pudimos obtener la frase del día",
+      text: "Intentá nuevamente más tarde."
+    });
+  }
+}
+
+
 
 function crearCard(producto) {
   return `

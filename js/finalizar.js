@@ -73,7 +73,9 @@ function finalizarCompra() {
     text: "Total pagado: " + formatearPrecio(total),
     confirmButtonText: "Volver a la tienda",
     confirmButtonColor: "#c89f65",
-    draggable: true
+    draggable: true,
+    timer: 3000,
+    timerProgressBar: true
   }).then(function () {
     // .then se ejecuta cuando el usuario cierra el cartel
     window.location.href = "index.html";

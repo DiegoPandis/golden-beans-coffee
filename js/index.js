@@ -12,7 +12,6 @@ async function mostrarDatoCafe() {
     }
     const data = await response.json();
     Swal.fire({
-      icon: "info",
       title: "Frase del día ☕ (en inglés)",
       text: data.slip.advice,
       confirmButtonText: "Cerrar",
@@ -41,7 +40,7 @@ function crearCard(producto) {
         <span class="precio">${formatearPrecio(producto.precio)}</span>
         <button onclick="agregarProducto(${producto.id})">
           <i class="fa-solid fa-cart-plus"></i>
-          Agregar al carrito
+          Agregar al pedido
         </button>
       </div>
     </article>

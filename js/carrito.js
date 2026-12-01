@@ -1,9 +1,4 @@
-/* ============================================================
-   FUNCIONES DEL CARRITO
-   Este archivo se usa en las DOS paginas (index y finalizar).
-   El carrito se guarda en localStorage para que no se pierda
-   al cambiar de pagina.
-   ============================================================ */
+
 
 // Trae el carrito guardado. Si no hay nada, devuelve un array vacio.
 function obtenerCarrito() {
@@ -54,7 +49,8 @@ function agregarProducto(id) {
     icon: "success",
     title: "Agregaste: " + producto.nombre,
     showConfirmButton: false,
-    timer: 1000
+    timer: 1000,
+    timerProgressBar: true
   });
 }
 
